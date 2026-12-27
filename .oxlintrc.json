@@ -45,8 +45,10 @@
     "tools/**",
     "scripts/docs-lifecycle/**",
     ".claude/hooks/**",
-    ".claude/skills/**/scripts/**",
+    ".claude/skills/**",
     ".devcontainer/**",
-    ".codex/**"
+    ".codex/**",
+    ".cursor/**",
+    "scripts/generate-agent-adapters.ts"
   ]
 }
