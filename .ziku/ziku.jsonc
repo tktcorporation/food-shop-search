@@ -67,6 +67,22 @@
     "scripts/lib/docs-lifecycle",
     "tools/agent-fleet",
     ".mcp.json",
-    "AGENTS.md"
+    "AGENTS.md",
+    ".claude/skills/ui-first-user-check",
+    ".claude/skills/legal-doc-writing",
+    ".claude/skills/handoff",
+    ".github/workflows/pull-request-metadata.yml",
+    ".claude/skills/rethink-before-asking",
+    ".claude/skills/design-improvement",
+    ".claude/hooks/manifest.json",
+    ".claude/hooks/prompt-routes.json",
+    ".cursor/hooks.json",
+    ".cursor/run-shared-hook.ts",
+    ".cursor/rules/*.mdc",
+    "scripts/generate-agent-adapters.ts",
+    ".claude/guides/tools/cursor.md",
+    ".claude/guides/tools/cloud-review.md",
+    ".codex/cloud-pr-feedback.cjs",
+    ".codex/create-reviewed-pr.cjs"
   ]
 }

@@ -17,6 +17,8 @@
     ".claude/output-styles/**",
     ".devcontainer/**",
     ".codex/**",
+    ".cursor/**",
+    "scripts/generate-agent-adapters.ts",
     ".ziku/**"
   ]
 }
